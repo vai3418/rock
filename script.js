@@ -5,8 +5,6 @@ let isGameStart = false;
 const choices = ["rock", "paper", "scissor"];
 
 
-
-
 const rockBtn = document.getElementById("rock");
 const paperBtn = document.getElementById("paper");
 const scissorBtn = document.getElementById("scissor");
